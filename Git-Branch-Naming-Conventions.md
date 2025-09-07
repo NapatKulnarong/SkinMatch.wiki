@@ -1,5 +1,3 @@
-# Git Branch Naming Conventions
-
 ### To keep our repository clean and consistent, please follow these branch naming conventions:
 
 ## General Rules
