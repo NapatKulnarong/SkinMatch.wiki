@@ -1,4 +1,3 @@
-# Requirements  
 _Last updated: Sep 8, 2025_
 
 ---
