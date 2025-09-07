@@ -40,10 +40,10 @@ This improves scalability for mobile and web clients.
 
 ### Good Examples
 
-* feat(api): implement product recommendations
+* `feat(api): implement product recommendations`
 
-* fix(ui): correct login button alignment
+* `fix(ui): correct login button alignment`
 
-* docs: add setup instructions for VM
+* `docs: add setup instructions for VM`
 
-* refactor(db): extract queries to repository layer
+* `refactor(db): extract queries to repository layer`
