@@ -4,6 +4,7 @@
 * [Project Planning](https://github.com/NapatKulnarong/SkinMatch/wiki/Project-Planning)
 * [User Stories](https://github.com/NapatKulnarong/SkinMatch/wiki/User-Stories)
 * [Requirements](https://github.com/NapatKulnarong/SkinMatch/wiki/Requirements)
+* [Use Cases](https://github.com/NapatKulnarong/SkinMatch/wiki/Use-Cases)
 * [Coding Guidelines](https://github.com/NapatKulnarong/SkinMatch/wiki/Coding-Guidlines)
 * [Git Branch Naming Conventions](https://github.com/NapatKulnarong/SkinMatch/wiki/Git-Branch-Naming-Conventions)
 * [Git Commit Naming Conventions](https://github.com/NapatKulnarong/SkinMatch/wiki/Git-Commit-Naming-Conventions)
