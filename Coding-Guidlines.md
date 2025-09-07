@@ -1,5 +1,3 @@
-# Coding Guidelines
-
 ## JavaScript
 
 ### Naming Conventions
