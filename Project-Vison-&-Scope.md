@@ -62,7 +62,7 @@ As a user, I want the recommendations to get smarter over time, using feedback a
 ---
 
 ### 4.2 Technology Stack
-- **Frontend**: React + TailwindCSS  
+- **Frontend**: Next.js + TailwindCSS  
 - **Backend**: Django Ninja Extra  
   - Built on top of Django, integrates seamlessly with Django ORM, authentication, and middleware.  
   - Provides automatic API documentation (Swagger / ReDoc).  
