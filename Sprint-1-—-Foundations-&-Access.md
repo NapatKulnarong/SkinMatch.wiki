@@ -15,7 +15,7 @@
 
 ---
 
-## Carry-Over Tasks → Sprint 2
+## Next Steps → Sprint 2
 - Implement database schema (Users, Products, SkinConcerns tables).  
 - Develop **Auth API** (sign-up | login | token | profile update).  
 - Build **initial UI pages** (sign-in, sign-up, home).  
