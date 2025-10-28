@@ -25,6 +25,7 @@ This improves scalability for mobile and web clients.
 | `chore`    | Maintenance tasks (configs, build, deps)             | `chore: update dependencies`               |
 | `perf`     | Performance improvements                             | `perf(query): optimize recommendation SQL` |
 | `ci`       | CI/CD configuration changes                          | `ci: fix GitHub Actions deploy job`        |
+| `merge`    | A merge from one branch into another                 | `merge: feature/ai into main`              |
 
 ### Best Practices
 
