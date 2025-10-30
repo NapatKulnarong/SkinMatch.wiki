@@ -21,4 +21,5 @@
 * [Sprint 3](./Sprint-3-—-Integration-&-CI-CD)
 ## Project Status Recap Videos:
 * [Sprint 1](https://www.youtube.com/watch?v=4K8nTCyZpXM&t=3s)
+* Sprint 2 do on-site presentation
 * [Sprint 4](https://www.youtube.com/watch?v=2TeoM3OghLA)
