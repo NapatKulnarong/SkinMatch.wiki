@@ -20,4 +20,5 @@
 * [Sprint 2](./Sprint-2-—-Core-UI-&-Basic-API-Setup)
 * [Sprint 3](./Sprint-3-—-Integration-&-CI-CD)
 ## Project Status Recap Videos:
-* [Sprint 1](url)
+* [Sprint 1](https://www.youtube.com/watch?v=4K8nTCyZpXM&t=3s)
+* [Sprint 4](https://www.youtube.com/watch?v=2TeoM3OghLA)
