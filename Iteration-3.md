@@ -1,1 +1,1 @@
-///
+During this iteration, the team focused on completing the core user flow—from registration to personalized usage and knowledge exploration. We enabled user registration, login, and session management; added skin profile creation for personalized recommendations; built informational pages to increase platform trust; and launched the Skin Knowledge and Fact Check sections with responsive educational content.
