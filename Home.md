@@ -27,6 +27,6 @@
 * Sprint 2 do on-site presentation
 * [Sprint 4](https://www.youtube.com/watch?v=2TeoM3OghLA)
 * [Sprint 5](https://www.youtube.com/watch?v=BeHpaB9aAkk)
-## Project Introduction Videos:
+## Project Demonstration & Development Process Videos:
 * [Video for Software Demonstration]()
 * [Video for Software Development](https://youtu.be/RGhJTRoFd2A)
