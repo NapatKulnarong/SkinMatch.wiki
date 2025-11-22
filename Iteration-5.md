@@ -1,1 +1,6 @@
-////
+- Deliver Ingredient Quick Search and instant scanner tools for fast skincare insights.
+- Achieve full mobile responsiveness across major pages.
+- Implement match history so users can revisit previous quiz outcomes.
+- Enhance account security with password policy and reset/change workflows.
+- Publish core trust pages including Terms of Service, Footer, About Us, and Skin Facts redesign.
+- Introduce personalized routine recommendations inside Skin Facts using user quiz/profile data.
