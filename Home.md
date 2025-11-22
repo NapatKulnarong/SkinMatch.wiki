@@ -15,12 +15,18 @@
 * [Iteration 4](https://github.com/NapatKulnarong/SkinMatch/wiki/Iteration-4)
 * [Iteration 5](https://github.com/NapatKulnarong/SkinMatch/wiki/Iteration-5)
 * [Iteration 6](https://github.com/NapatKulnarong/SkinMatch/wiki/Iteration-6)
-## Sprint Retrospectives:
+### Sprint Retrospectives:
 * [Sprint 1](./Sprint-1-—-Project-Setup-&-Initialization)
 * [Sprint 2](./Sprint-2-—-Core-UI-&-Basic-API-Setup)
 * [Sprint 3](./Sprint-3-—-Integration-&-CI-CD)
+* [Sprint 4](./Sprint-4-—-OAuth-Match-History-&-CI-CD)
+* [Sprint 5](./Sprint-5-—-Product-Scanner-Wishlist-&-Security)
+* [Sprint 6](./Sprint-6-—-Final-Integration-&-Deployment)
 ## Project Status Recap Videos:
 * [Sprint 1](https://www.youtube.com/watch?v=4K8nTCyZpXM&t=3s)
 * Sprint 2 do on-site presentation
 * [Sprint 4](https://www.youtube.com/watch?v=2TeoM3OghLA)
 * [Sprint 5](https://www.youtube.com/watch?v=BeHpaB9aAkk)
+## Project Introduction Videos:
+* [Video for Software Demonstration]()
+* [Video for Software Development](https://youtu.be/RGhJTRoFd2A)
