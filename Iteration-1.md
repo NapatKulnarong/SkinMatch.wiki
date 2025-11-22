@@ -1,2 +1,4 @@
-(1) Provide Personalized Skincare Recommendations
-Use the SkinMatch quiz and internal matching engine to analyze users’ concerns, sensitivities, and budget, then generate personalized routines and product suggestions.
+- Define the core user journey and main features of SkinMatch.
+- Set up a shared GitHub repository and Wiki for documentation.
+- Draft an initial database schema aligned with the planned user flow.
+- Prepare user-flow and sequence diagrams for the architecture and API.
