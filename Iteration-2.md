@@ -1,1 +1,4 @@
-////
+- Select the development tools, frameworks, and technology stack for SkinMatch.
+- Set up GitHub Wiki, README, and shared documentation practices.
+- Define naming conventions, coding standards, and commit message style.
+- Establish the team’s workflow: branching model, task assignment, and development process.
