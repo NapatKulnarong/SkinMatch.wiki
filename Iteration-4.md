@@ -1,1 +1,17 @@
-During this iteration, the team connected the full personalized skincare flow—from quiz inputs to AI-enhanced results and recommendations—creating a complete end-to-end experience. We delivered a fully personalized quiz with tailored results, integrated Gemini AI for insights and strategy notes, added match history, improved backend–frontend data flow, enhanced UI/UX across key pages, and expanded admin tools for managing Skin Facts, views, quiz data, and product information.
+**Duration:** 6 October – 29 October
+
+### Objectives
+- Deliver personalized quiz results end-to-end.  
+- Integrate Gemini AI insights and strategy notes.  
+- Add match history and email sending for results.  
+- Expand admin tools for content and product management.  
+- Improve UI/UX consistency and responsiveness.
+
+### Planned Deliverables
+- Gemini AI integration with unified schema outputs.  
+- Google OAuth 2.0 login integration.  
+- Match History page with previous quiz sessions.  
+- Result saving + email delivery feature.  
+- Admin panel updates: publish Skin Facts, manage products, track views.  
+- Updated responsive quiz UI and improved transitions.  
+- Database updates for article metadata and product details.
