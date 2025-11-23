@@ -1,4 +1,3 @@
-# Sprint 6 Retrospective: Final Features & Production Readiness
 **Duration:** 13 November - 23 November
 
 ## What Went Well ✅
