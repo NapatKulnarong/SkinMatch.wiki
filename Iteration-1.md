@@ -1,4 +1,3 @@
-Iteration 1 — Project Initialization (Planned)
 **Duration:** Early Semester – 7 September
 
 ### Objectives
