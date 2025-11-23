@@ -1,4 +1,3 @@
-# Sprint 4 Retrospective: AI Integration & Personalization
 **Duration:** 6 October - 29 October
 
 ## What Went Well ✅
