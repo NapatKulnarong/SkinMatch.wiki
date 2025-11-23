@@ -1,4 +1,3 @@
-# Sprint 1 Retrospective: Foundations & Ideation
 **Duration:** Early semester - 7 September
 
 ## What Went Well ✅
