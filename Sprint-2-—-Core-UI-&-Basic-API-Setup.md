@@ -1,4 +1,3 @@
-# Sprint 2 Retrospective: System Preparation & Tool Selection
 **Duration:** 8 September - 17 September
 
 ## What Went Well ✅
